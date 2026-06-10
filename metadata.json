@@ -1,0 +1,6 @@
+{
+  "name": "Selaras Catering",
+  "description": "Landing page modern dan elegan untuk Selaras Catering dengan menu interaktif, galeri foto, testimoni, dan pemesanan online terintegrasi ke WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
